@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.alessandromoraes.notandro",
+        "sha256_cert_fingerprints": ["F2:98:A0:42:33:49:E3:ED:BC:A0:69:B0:1F:99:3C:41:6B:D1:C4:3E:A5:63:81:77:45:4A:66:BD:F8:90:33:E1"]
+      }
+    }]
